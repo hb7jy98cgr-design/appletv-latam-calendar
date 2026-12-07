@@ -725,6 +725,51 @@ const RELEASES = {
     { title: 'The 12 Dates of Christmas', market: 'MX + PL', appleId: null },
     { title: 'La Eterna Adolescente', market: 'MX only', appleId: null },
   ],
+  '2027-01-02': [
+    { title: 'Roise & Frank', market: '2022.0', appleId: 1783346680 },
+    { title: 'Sparkle: A Unicorn Tale', market: '2023.0', appleId: 1782937968 },
+    { title: 'Ashgrove', market: '2022.0', appleId: 1782941697 },
+    { title: 'Warhorse One', market: '2023.0', appleId: 1783348975 },
+  ],
+  '2027-01-09': [
+    { title: 'The Temple Woods Gang', market: '2022.0', appleId: 1784463113 },
+    { title: 'The Mercator Trail', market: '2022.0', appleId: 1784464349 },
+    { title: 'A Midsummer Nights Dream', market: '2022.0', appleId: 1784468365 },
+    { title: 'Lucky Louie', market: '2023.0', appleId: 1784528279 },
+  ],
+  '2027-01-15': [
+    { title: 'Dog: Apocalypse', market: '2022.0', appleId: 1784511406 },
+  ],
+  '2027-01-16': [
+    { title: 'Mini World: Power Awakens', market: '2022.0', appleId: 1784521183 },
+    { title: 'Taste of Freedom', market: '2023.0', appleId: 1784524146 },
+    { title: 'Swarm', market: '2023.0', appleId: 1784526181 },
+    { title: 'Southern Gospel', market: '2023.0', appleId: 1784762223 },
+  ],
+  '2027-01-22': [
+    { title: 'Spin State', market: '2022.0', appleId: 1784712254 },
+    { title: 'Be a Man', market: '2023.0', appleId: 1784715912 },
+    { title: 'Head Count', market: '2023.0', appleId: 1784719483 },
+  ],
+  '2027-01-23': [
+    { title: 'Outpost', market: '2022.0', appleId: 1784721931 },
+    { title: 'Chalice of Blood', market: '2022.0', appleId: 1784727475 },
+    { title: 'I\'m Charlie Walker', market: '2022.0', appleId: 1784759078 },
+  ],
+  '2027-01-29': [
+    { title: 'The Devil Beneath', market: '2023.0', appleId: 1785935393 },
+    { title: 'Dying to Sleep', market: '2023.0', appleId: 1785940097 },
+    { title: '70 Is Just a Number', market: '2021.0', appleId: 1785943729 },
+  ],
+  '2027-01-30': [
+    { title: 'Out of Sync', market: '2021.0', appleId: 1781658761 },
+    { title: 'Unfinished Affairs', market: '2022.0', appleId: 1782529146 },
+    { title: 'Escort Girl aka Eskortnitsa', market: '2023.0', appleId: 1785951886 },
+    { title: 'Before Dawn', market: '2024.0', appleId: 1787381267 },
+    { title: 'Hill of Vision', market: '2022.0', appleId: 1787384546 },
+    { title: 'Irréductible / Employee of the Month', market: '2022.0', appleId: 1787389087 },
+    { title: '777 Charlie', market: '2022.0', appleId: 1788548742 },
+  ],
 };
 const PROMOTIONS = [
   {
